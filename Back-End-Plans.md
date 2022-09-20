@@ -1,10 +1,5 @@
 ### Resources 
-* https://www.blackboard.com/try 
-* https://bb.mwcc.edu/ 
-* https://bb.mwcc.edu/webapps/discussionboard/do/forumaction=list_threads&course_id=_790_1&nav=discussion_board_entry&conf_id=_881_1&forum_id=_1284_1# 
-
-Reference:
-https://developer.blackboard.com/portal/displayApi
+* [API](https://developer.blackboard.com/portal/displayApi)
 
 ### Settings Needed 
 - [] Auto Login
@@ -19,8 +14,8 @@ https://developer.blackboard.com/portal/displayApi
 - [] List Discussion forum
 - [] Refresh data
 
-Puppeteer for Login & Quizzes
+### Workflow for Login & Quizzes
 
 Scraper -> [DB] -> [Personal API] -> Front End
-WebSocket server for notifications and stuff <-> Front End
-Front End -> Force scraper to update
+WebSocket Server for Notifications and Updates <-> Front End
+Front End -> Force Update
