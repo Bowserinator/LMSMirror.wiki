@@ -1,14 +1,15 @@
-TODO: download sample queries
-Setup our own LMS for testing?
+### TODO: 
+* download sample queries
+* Setup our own LMS for testing?
 > Doesnt seem possible
 > https://www.blackboard.com/try maybe lol
-https://bb.mwcc.edu/  - demo/demo
-https://bb.mwcc.edu/webapps/discussionboard/do/forum?action=list_threads&course_id=_790_1&nav=discussion_board_entry&conf_id=_881_1&forum_id=_1284_1# 
+* https://bb.mwcc.edu/  - demo/demo
+* https://bb.mwcc.edu/webapps/discussionboard/do/forum?action=list_threads&course_id=_790_1&nav=discussion_board_entry&conf_id=_881_1&forum_id=_1284_1# 
 
 Reference:
 https://developer.blackboard.com/portal/displayApi
 
-Settings
+### Settings
 * How often to refresh
 * Auto login / stuff
 * Max file size to download (ie, don’t locally cache files that are too large)
@@ -17,7 +18,7 @@ Settings
 * Reminders about missing assignments
 
 
-Backend:
+### Backend:
 * List all courses
 * List file tree for a course at a given level
 * List announcements
