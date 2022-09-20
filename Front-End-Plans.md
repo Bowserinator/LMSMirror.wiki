@@ -1,25 +1,17 @@
-### Pages required
-* Courses page (Make default)
-* Course main page
-* Course announcements
-* Course grades
-* Content listing page
-* Discussion forum
+### Required Pages:
+- [ ] Courses(Default)
+- [ ] Course Main
+- [ ] Course Announcements
+- [ ] Course Grades
+- [ ] Content Listing 
+- [ ] Discussion Forum
 
-### Additional pages (not in vanilla LMS)
-* File search - search all files from any classes
-
-All pages should have a refresh button (force update cache) + a link to the original page on LMS
-
-### Pages that might be nice to have?
-* Calendar
-* Grades (for all courses)
-* Activity stream / messages (maybe merge)
-* Organizations (what’s this used for?)
-* Assist tools page
-* Account page
-* Institution page
-* Quiz page
-
-
-
+### Optional Pages:
+- [ ] Calendar
+- [ ] Grades 
+- [ ] Activity Stream / Messages
+- [ ] Organizations 
+- [ ] Assist Tools
+- [ ] Account
+- [ ] Institution
+- [ ] Quizzes
