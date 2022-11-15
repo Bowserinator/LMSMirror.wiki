@@ -4,7 +4,7 @@
 - ✓ Course Announcements
 - ✓ Course Grades
 - ✓ Content Listing 
-- [ ] Discussion Forum
+- Discussion Forum
 
 ### Optional Pages:
 - [ ] Calendar
