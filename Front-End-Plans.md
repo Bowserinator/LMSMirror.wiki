@@ -1,10 +1,10 @@
 ### Required Pages:
-- [✓] Courses(Default)
-- [✓] Course Main
-- [✓] Course Announcements
-- [✓] Course Grades
-- [✓] Content Listing 
-- [X] Discussion Forum
+- [X] Courses(Default)
+- [X] Course Main
+- [X] Course Announcements
+- [X] Course Grades
+- [X] Content Listing 
+- [ ] Discussion Forum
 
 ### Optional Pages:
 - [ ] Calendar
