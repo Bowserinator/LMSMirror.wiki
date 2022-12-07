@@ -1,4 +1,5 @@
 ### Resources 
+* [PostgreSQL](https://www.postgresql.org/docs/)
 * [API](https://developer.blackboard.com/portal/displayApi)
 
 ### Settings Needed 
